@@ -33,3 +33,6 @@ Callers should use `try/catch` and show the message to the player.
 ### Known limitation
 MockAPI has no login, and the answer (`culpritId`) is stored in the case data,
 so a curious player could find it in the browser's Network tab.
+
+### References and AI Usage
+Artificial intelligence tools, including ChatGPT and Claude, were used during the development of this project to support the coding and design process. They assisted with CSS styling and improving the overall appearance and layout of the user interface. Additionally, AI tools were used to debug JavaScript and CSS code, identify errors, suggest possible solutions, and explain problems encountered during development. They also provided guidance on improving code structure and fixing functionality issues. All AI-generated suggestions were reviewed, tested, and modified where necessary to ensure they met the project's requirements.
